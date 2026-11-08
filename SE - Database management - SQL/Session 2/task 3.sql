@@ -1,0 +1,14 @@
+
+CREATE DATABASE IF NOT EXISTS school_db;
+
+USE school_db;
+
+ALTER TABLE students
+ADD COLUMN email VARCHAR(60);
+
+DESCRIBE students;
+
+ALTER TABLE students
+MODIFY COLUMN city VARCHAR(50);
+
+DESCRIBE students;
