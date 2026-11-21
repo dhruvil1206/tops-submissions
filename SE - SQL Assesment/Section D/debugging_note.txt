@@ -1,0 +1,9 @@
+TEST & DEBUG (WITHOUT AI)
+
+I tested the original AI-generated stored procedure using different restaurant IDs and month numbers.
+
+I found that the original procedure returned an empty result when no orders existed for the selected month.
+
+I improved the procedure by adding IF-ELSE conditions to handle missing orders, invalid month numbers, and invalid restaurant IDs.
+
+Now the procedure displays meaningful messages and returns the correct order summary when data is available.

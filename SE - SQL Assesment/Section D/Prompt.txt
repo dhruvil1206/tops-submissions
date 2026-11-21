@@ -1,0 +1,10 @@
+Write a MySQL stored procedure named `restaurant_monthly_summary` that accepts two input parameters: restaurant_id and month_number (1–12).
+
+The procedure should calculate:
+1. Total number of orders.
+2. Total revenue.
+3. Average order value.
+
+Use SELECT, GROUP BY and aggregate functions. If the restaurant has no orders in the selected month, display a meaningful message instead of an empty result.
+
+Make sure the procedure works in MySQL Workbench.
