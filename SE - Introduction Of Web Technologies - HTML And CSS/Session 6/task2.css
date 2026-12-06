@@ -1,0 +1,8 @@
+.pass {
+    display: inline-block;
+    width: 220px;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 2px solid black;
+    margin: 12px;
+}

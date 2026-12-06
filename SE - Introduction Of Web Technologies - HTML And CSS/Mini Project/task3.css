@@ -1,0 +1,18 @@
+/* Timetable Section */
+.gym-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: center;
+}
+
+.gym-table th,
+.gym-table td {
+    border: 1px solid #ccc;
+    padding: 8px 4px;
+}
+
+.gym-table th {
+    background-color: #343a40;
+    color: white;
+}

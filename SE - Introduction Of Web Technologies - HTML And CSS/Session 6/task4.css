@@ -1,0 +1,13 @@
+.pass {
+    position: relative;
+}
+
+.popular {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #E76F51;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}

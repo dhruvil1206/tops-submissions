@@ -1,0 +1,16 @@
+@media (max-width: 768px) {
+
+    .passes {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 100px);
+    }
+
+}

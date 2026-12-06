@@ -1,0 +1,21 @@
+
+/* PG Brand Colour */
+:root {
+    --pg-color: #6f42c1;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: var(--pg-color);
+    border-color: var(--pg-color);
+}
+
+/* Card Border */
+.card {
+    border: 2px solid var(--pg-color);
+}
+
+/* Navbar Brand Font */
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+}

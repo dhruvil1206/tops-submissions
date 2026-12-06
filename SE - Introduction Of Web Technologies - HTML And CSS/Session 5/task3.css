@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    background-color: #F4F1DE;
+    margin: 0;
+}
+
+h1 {
+    background-color: #264653;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: rgb(231, 111, 81);
+}
+
+p {
+    font-size: 16px;
+    color: #333333;
+}
+
+.highlight {
+    background-color: #E9C46A;
+    padding: 10px;
+}
+
+#contact {
+    background-color: lightblue;
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    background-color: #2A9D8F;
+    padding: 10px;
+}

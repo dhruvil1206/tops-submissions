@@ -1,0 +1,17 @@
+.schedule {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.slot {
+    flex: 1;
+    padding: 16px;
+    border: 2px solid black;
+    background-color: lightblue;
+}
+
+.first-slot {
+    flex: 2;
+}

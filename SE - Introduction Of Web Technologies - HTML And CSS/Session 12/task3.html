@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PG Finder - Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">PG Finder</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="listings.html">Listings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="pgCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+                     class="d-block w-100" alt="PG Room" height="400">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+                     class="d-block w-100" alt="Bedroom" height="400">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
+                     class="d-block w-100" alt="Living Room" height="400">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#pgCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#pgCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Why Choose Us -->
+    <section class="container py-4">
+        <h2 class="text-center fw-bold text-primary mb-4">Why Choose Us</h2>
+
+        <div class="row text-center">
+            <div class="col-12 col-md-4 mb-3">
+                <h3 class="fw-bold">Verified Owners</h3>
+                <p class="text-muted">
+                    All PG owners are verified.<br>
+                    Stay safe and comfortable.
+                </p>
+            </div>
+
+            <div class="col-12 col-md-4 mb-3">
+                <h3 class="fw-bold">Meals Included</h3>
+                <p class="text-muted">
+                    Enjoy fresh and healthy meals.<br>
+                    Food facilities are available.
+                </p>
+            </div>
+
+            <div class="col-12 col-md-4 mb-3">
+                <h3 class="fw-bold">Near Bus Stop</h3>
+                <p class="text-muted">
+                    PG rooms are near bus stops.<br>
+                    Easy and convenient travelling.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Section -->
+    <section class="container py-4 text-center">
+        <h1 class="display-5 fw-bold">Welcome to PG Finder</h1>
+        <p class="lead">Find comfortable and affordable PG accommodation.</p>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="container py-4" id="contact">
+        <div class="container p-4">
+            <h2 class="text-center fw-bold">Contact Us</h2>
+
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Your Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Your Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Message</label>
+                    <textarea class="form-control" rows="3" placeholder="Enter your message"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer text-white text-center py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>About</h5>
+                    <p>PG Finder provides comfortable rooms.</p>
+                    <p>Find your perfect PG accommodation.</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Areas</h5>
+                    <p>Ahmedabad</p>
+                    <p>Gandhinagar</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>Email: pgfinder@gmail.com</p>
+                    <p>Phone: +91 9876543210</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
